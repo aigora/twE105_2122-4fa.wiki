@@ -9,6 +9,4 @@ En esta web se te darán a elegir entre 22 cartas de las cuales tendrás que sel
 
 ## · DIAGRAMA DE FLUJO DE LOS PROCESOS REALIZADOS POR EL PROGRAMA
 ![image](https://user-images.githubusercontent.com/79969508/170085195-dba32e34-5623-4f04-b33f-4bda5d9c8936.png)
-
-
 ## · FUNCIONAMIENTO DE LA WEB
