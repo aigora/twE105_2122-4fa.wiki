@@ -35,14 +35,14 @@ FOTITO DE RESULTADO KARMA
 
 - La función `int construirMazo(FILE *fichero)` construye el mazo con una carta menos cada vez que se elige una carta.
 - La función `int indexOf(int *indices, int cont, int num)` ????
-- La función `void mezclarCartas (int *indices, int cont)` 
-- FUNCIÓN `void barajar (int cont)`
-- FUNCIÓN `void mostrarCartas (int cont)`
-- FUNCIÓN `void intercambiarCartas(int i, int n)`
-- FUNCIÓN `int pedirSeleccion()`
-- FUNCIÓN `void retirarCarta(int *mazo, int cont,int seleccion)`
-- FUNCIÓN `int actualizarKarma(int seleccion)`
-- FUNCIÓN `void iniciarPreguntas()`
+- La función `void mezclarCartas (int *indices, int cont)` muestra por pantalla la carta elegida por el usuario aleatoriamente.
+- La función `void barajar (int cont)` mezcla las cartas del mazo cada vez que se quita una carta por pregunta.
+- La función `void mostrarCartas (int cont)` ????? 
+- La función `void intercambiarCartas(int i, int n)` ????
+- La función `int pedirSeleccion()` pide al usuario que elija una carta de la cantidad exacta en cada pregunta, es decir, una carta menos por cada pregunta.
+- La función `void retirarCarta(int *mazo, int cont,int seleccion)` o `void quitarCarta(int n, int max)` (????? cual) quita una carta cada vez que elige una una carta, la retira del mazo de cartas.
+- La función `int actualizarKarma(int seleccion)` hace que cada vez que el usuario elija una carta con su karma correspondiente, el contador del karma se actualice según la carta escogida.
+- La función `void iniciarPreguntas()` hace que por cada carta escogida mire el karma que le corresponde en el archivo _arcanosmayores.csv_ y lo imprima por pantalla.
 
 
 
