@@ -17,7 +17,34 @@ Al iniciar el programa se nos presenta el panel introductorio con una breve intr
 
 FOTITO!!!!
 
- 
+Cada vez que se introduce un numero y selecciona una carta, nuestro programa muestra por pantalla la carta seleccionada, el karma que tiene la carta seleccionada así como su descripción y lo que representa. Este proceso se repite para todas las preguntas almacenadas en el fichero llamado _PREGUNTAS.txt_. 
+
+FOTITO PREGUNTAS FICHERO
+
+Como podéis observar, este es el formato que sigue todo el programa así que en la siguiente foto se mostraran 3 preguntas realizadas en nuestro programa.
+
+FOTITO DE 3 PREGUNTAS
+
+Finalmente una vez, elegidas todas las cartas, el programa calcula el karma obtenido en base a las cartas elegidas y muestra por pantalla el resultado del mismo es decir si es muy malo, malo, bueno o muy bueno. Una vez anunciado el karma, el programa de nuestro oráculo habrá finalizado.
+
+FOTITO DE RESULTADO KARMA
+
+## · FUNCIONES USADAS
+
+- La función `int cargarPreguntas(FILE *fichero)` abre el fichero _PREGUNTAS.txt_ y carga las preguntas que contiene el fichero.
+
+- La función `int construirMazo(FILE *fichero)` construye el mazo con una carta menos cada vez que se elige una carta.
+- La función `int indexOf(int *indices, int cont, int num)` ????
+- La función `void mezclarCartas (int *indices, int cont)` 
+- FUNCIÓN `void barajar (int cont)`
+- FUNCIÓN `void mostrarCartas (int cont)`
+- FUNCIÓN `void intercambiarCartas(int i, int n)`
+- FUNCIÓN `int pedirSeleccion()`
+- FUNCIÓN `void retirarCarta(int *mazo, int cont,int seleccion)`
+- FUNCIÓN `int actualizarKarma(int seleccion)`
+- FUNCIÓN `void iniciarPreguntas()`
+
+
 
 
 
