@@ -31,6 +31,7 @@ Finalmente una vez, elegidas todas las cartas, el programa calcula el karma obte
 
 Además, una vez finalizado el programa, se crea un fichero en el que se almacenaran los nombres de los usuarios con el numero de su respectivo karma, como se puede visualizar a continuación. 
 
+![image](https://user-images.githubusercontent.com/80158943/170728938-1bf9ee3d-6578-4a90-a0e4-f5e07c7d0318.png)
 
 ## · FUNCIONES USADAS
 
@@ -43,7 +44,7 @@ Además, una vez finalizado el programa, se crea un fichero en el que se almacen
 - La función `void mostrarCartas (int cont)` ????? 
 - La función `void intercambiarCartas(int i, int n)` ????
 - La función `int pedirSeleccion()` pide al usuario que elija una carta de la cantidad exacta en cada pregunta, es decir, una carta menos por cada pregunta.
-- La función `void retirarCarta(int *mazo, int cont,int seleccion)` o `void quitarCarta(int n, int max)` (????? cual) quita una carta cada vez que elige una una carta, la retira del mazo de cartas.
+- La función `void quitarCarta(int n, int max)` quita una carta cada vez que elige una una carta, la retira del mazo de cartas.
 - La función `int actualizarKarma(int seleccion)` hace que cada vez que el usuario elija una carta con su karma correspondiente, el contador del karma se actualice según la carta escogida.
 - La función `void iniciarPreguntas()` hace que por cada carta escogida mire el karma que le corresponde en el archivo _arcanosmayores.csv_ y lo imprima por pantalla.
 - La función `float resultadoKarma(int karma, int numPreguntas)` hace la division del karma entre el numero de preguntas que hay, para así sacar el porcentaje.
