@@ -1,5 +1,5 @@
 #  BIENVENIDO A LA MISTICA WEB DEL TAROT **4FANORACULOUS**
-En esta web se te darán a elegir entre 22 cartas de las cuales tendrás que seleccionar 12, una para cada aspecto de tu vida.
+En esta web se te darán a elegir entre 22 cartas de las cuales tendrás que seleccionar 12, una para cada aspecto de tu vida. Cada carta revelara una parte de ti, y como resultado de todas las cartas, 4fanoraculous te podrá aconsejar sobre como seguir tu camino de la forma mas coherente y prospera.
 
 ![image](https://user-images.githubusercontent.com/79969508/169809289-ccf527bb-755d-483c-bacf-193f345d2c66.png)
 
