@@ -15,19 +15,22 @@ En esta web se te darán a elegir entre 22 cartas de las cuales tendrás que sel
 
 Al iniciar el programa se nos presenta el panel introductorio con una breve introducción a nuestro oráculo, donde finalmente te pide el nombre. Una vez introducido el mismo, el programa empieza a ejecutarse y pide al usuario que introduzca un numero comprendido entre el 1 y el 22 (el numero de cartas del tarot disponibles).
 
-FOTITO!!!!
+![image](https://user-images.githubusercontent.com/80158943/170723744-db604904-d4ba-40e2-aa08-abf009b610cb.png)
 
 Cada vez que se introduce un numero y selecciona una carta, nuestro programa muestra por pantalla la carta seleccionada, el karma que tiene la carta seleccionada así como su descripción y lo que representa. Este proceso se repite para todas las preguntas almacenadas en el fichero llamado _PREGUNTAS.txt_. 
 
-FOTITO PREGUNTAS FICHERO
+![image](https://user-images.githubusercontent.com/80158943/170724194-c1178055-4d67-4092-b6bb-b5c7879804bd.png)
 
 Como podéis observar, este es el formato que sigue todo el programa así que en la siguiente foto se mostraran 3 preguntas realizadas en nuestro programa.
 
-FOTITO DE 3 PREGUNTAS
+![image](https://user-images.githubusercontent.com/80158943/170724948-75fca6ff-f17a-47f7-9363-4a2ef20c6379.png)
 
 Finalmente una vez, elegidas todas las cartas, el programa calcula el karma obtenido en base a las cartas elegidas y muestra por pantalla el resultado del mismo es decir si es muy malo, malo, bueno o muy bueno. Una vez anunciado el karma, el programa de nuestro oráculo habrá finalizado.
 
-FOTITO DE RESULTADO KARMA
+![image](https://user-images.githubusercontent.com/80158943/170725593-8d62dafa-3204-4e87-8b56-9e2d7135b419.png)
+
+Además, una vez finalizado el programa, se crea un fichero en el que se almacenaran los nombres de los usuarios con el numero de su respectivo karma, como se puede visualizar a continuación. 
+
 
 ## · FUNCIONES USADAS
 
@@ -43,7 +46,8 @@ FOTITO DE RESULTADO KARMA
 - La función `void retirarCarta(int *mazo, int cont,int seleccion)` o `void quitarCarta(int n, int max)` (????? cual) quita una carta cada vez que elige una una carta, la retira del mazo de cartas.
 - La función `int actualizarKarma(int seleccion)` hace que cada vez que el usuario elija una carta con su karma correspondiente, el contador del karma se actualice según la carta escogida.
 - La función `void iniciarPreguntas()` hace que por cada carta escogida mire el karma que le corresponde en el archivo _arcanosmayores.csv_ y lo imprima por pantalla.
-
+- La función `float resultadoKarma(int karma, int numPreguntas)` hace la division del karma entre el numero de preguntas que hay, para así sacar el porcentaje.
+- La función `void leerDescripciones(float reskar)` abre el fichero _DESCRIPCIONES.txt_ y en base al porcentaje de karma obtenido, muestra por pantalla el resultado correspondiente al mismo. 
 
 
 
