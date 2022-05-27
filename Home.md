@@ -42,7 +42,7 @@ Además, una vez finalizado el programa, se crea un fichero en el que se almacen
 - La función `void mezclarCartas (int *indices, int cont)` muestra por pantalla la carta elegida por el usuario aleatoriamente.
 - La función `void barajar (int cont)` acaba de barajar las cartas gracias a la función `void intercambiarCartas(int i, int n)`. 
 - La función `void mostrarCartas (int cont)` muestra por pantalla el numero de cartas que quedan, es decir, cada vez que se escoge una carta, el numero de cartas disminuye una unidad.
-- La función `void intercambiarCartas(int i, int n)` mezcla las cartas del mazo aleatoriamente cada vez que se quita una carta por pregunta.
+- La función `void intercambiarCartas(int i, int n)` mezcla las cartas del mazo aleatoriamente mediante una variable auxiliar cada vez que se quita una carta por pregunta.
 - La función `int pedirSeleccion()` pide al usuario que elija una carta de la cantidad exacta en cada pregunta, es decir, una carta menos por cada pregunta.
 - La función `void quitarCarta(int n, int max)` quita una carta cada vez que elige una una carta, la retira del mazo de cartas.
 - La función `int actualizarKarma(int seleccion)` hace que cada vez que el usuario elija una carta con su karma correspondiente, el contador del karma se actualice según la carta escogida.
